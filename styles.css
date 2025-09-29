@@ -1,0 +1,13 @@
+  h1 {
+      color: aqua;
+      background-color: aliceblue;
+  }
+
+  p {
+      color: rgba(221, 17, 17, 0.8);
+  }
+
+  img {
+      width: 100px;
+      height: 100px;
+  }
